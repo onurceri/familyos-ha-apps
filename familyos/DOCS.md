@@ -30,7 +30,7 @@ Installing FamilyOS on a phone as an app needs HTTPS. See [HTTPS and phones](htt
 - The Home Assistant integration, <https://github.com/onurceri/familyos-homeassistant>, shows your FamilyOS calendars, tasks and more inside Home Assistant.
 - The FamilyOS Home Assistant extension (Settings in FamilyOS, Family, Extensions) lets FamilyOS read and use your Home Assistant. See [Home Assistant](https://github.com/onurceri/family-os/blob/main/docs/guide/home-assistant.md) in the guide.
 
-When FamilyOS runs as an app, use `http://homeassistant.local:8123` or your Home Assistant's IP address, not `localhost`, from FamilyOS.
+When FamilyOS connects to Home Assistant, enter Home Assistant's IP address, for example `http://192.168.1.20:8123`; `localhost` and `.local` names do not work from inside the app.
 
 ## Backups
 
