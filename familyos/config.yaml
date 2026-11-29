@@ -7,8 +7,6 @@ image: ghcr.io/onurceri/familyos-ha
 arch:
   - aarch64
   - amd64
-startup: application
-boot: auto
 init: false
 backup: cold
 backup_exclude:
@@ -18,7 +16,6 @@ ports:
 ports_description:
   3000/tcp: Web interface
 webui: "http://[HOST]:[PORT:3000]"
-watchdog: "http://[HOST]:[PORT:3000]/health"
 options:
   base_url: "http://homeassistant.local:3000"
 schema:
