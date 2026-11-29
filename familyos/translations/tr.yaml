@@ -1,0 +1,12 @@
+configuration:
+  base_url:
+    name: Adres
+    description: FamilyOS'u açtığın adres, örneğin http://192.168.1.20:3000 veya https://family.example.com. Bildirimlerdeki ve girişteki bağlantılar bunu kullanır.
+  trusted_origins:
+    name: Ek adresler
+    description: FamilyOS'u ayrıca açtığın diğer adresler, virgülle ayrılmış. Yoksa boş bırak.
+  log_level:
+    name: Günlük düzeyi
+    description: FamilyOS'un günlüğe ne kadar ayrıntı yazacağı. Varsayılan için (info) boş bırak.
+network:
+  3000/tcp: Web arayüzü

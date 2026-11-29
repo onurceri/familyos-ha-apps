@@ -1,0 +1,12 @@
+configuration:
+  base_url:
+    name: Adres
+    description: Het adres waarop je FamilyOS opent, bijvoorbeeld http://192.168.1.20:3000 of https://family.example.com. Links in meldingen en bij het inloggen gebruiken dit.
+  trusted_origins:
+    name: Extra adressen
+    description: Andere adressen waarop je FamilyOS ook opent, gescheiden door komma's. Laat leeg als er geen zijn.
+  log_level:
+    name: Logniveau
+    description: Hoeveel details FamilyOS in het logboek schrijft. Laat leeg voor de standaard (info).
+network:
+  3000/tcp: Webinterface

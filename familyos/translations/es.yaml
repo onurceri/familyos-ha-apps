@@ -1,0 +1,12 @@
+configuration:
+  base_url:
+    name: Dirección
+    description: La dirección con la que abres FamilyOS, por ejemplo http://192.168.1.20:3000 o https://family.example.com. Los enlaces de las notificaciones y del inicio de sesión la usan.
+  trusted_origins:
+    name: Direcciones adicionales
+    description: Otras direcciones con las que también abres FamilyOS, separadas por comas. Déjalo vacío si no hay ninguna.
+  log_level:
+    name: Nivel de registro
+    description: Cuánto detalle escribe FamilyOS en el registro. Déjalo vacío para el valor por defecto (info).
+network:
+  3000/tcp: Interfaz web

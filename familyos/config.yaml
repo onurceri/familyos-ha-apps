@@ -1,0 +1,27 @@
+name: FamilyOS
+slug: familyos
+description: Self-hosted family organizer for calendar, tasks, chores, kitchen and household records
+version: "0.15.2"
+url: https://github.com/onurceri/family-os
+image: ghcr.io/onurceri/familyos-ha
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: false
+backup: cold
+backup_exclude:
+  - backups/*
+ports:
+  3000/tcp: 3000
+ports_description:
+  3000/tcp: Web interface
+webui: "http://[HOST]:[PORT:3000]"
+watchdog: "http://[HOST]:[PORT:3000]/health"
+options:
+  base_url: "http://homeassistant.local:3000"
+schema:
+  base_url: url
+  trusted_origins: str?
+  log_level: list(trace|debug|info|warn|error)?
