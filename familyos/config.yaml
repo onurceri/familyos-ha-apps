@@ -1,7 +1,7 @@
 name: FamilyOS
 slug: familyos
 description: Self-hosted family organizer for calendar, tasks, chores, kitchen and household records
-version: "0.15.2"
+version: "0.15.3"
 url: https://github.com/onurceri/family-os
 image: ghcr.io/onurceri/familyos-ha
 arch:
