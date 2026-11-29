@@ -19,6 +19,6 @@ webui: "http://[HOST]:[PORT:3000]"
 options:
   base_url: "http://homeassistant.local:3000"
 schema:
-  base_url: url
+  base_url: match(^https?://[^/\s]+(/.*)?$)
   trusted_origins: str?
   log_level: list(trace|debug|info|warn|error)?
