@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.16.0
+
+- FamilyOS 0.16.0: the public API names this installation with a stable id, so the Home Assistant integration (0.3.0) keeps the connection when the address changes.
+- In a recipe, the shopping list picker names the default list.
+
 ## 0.15.3
 
 - FamilyOS 0.15.3: when FamilyOS is opened at an address other than the app's **Address**, sign-in now says so and links the right address, instead of a general error.
