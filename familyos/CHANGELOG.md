@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.17.0
+
+- FamilyOS 0.17.0: share one calendar event as a picture, a message or a calendar file.
+- Security: updates tar and ws.
+
 ## 0.16.0
 
 - FamilyOS 0.16.0: the public API names this installation with a stable id, so the Home Assistant integration (0.3.0) keeps the connection when the address changes.
