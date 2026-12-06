@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.0
+
+- FamilyOS 0.18.0: chores earn points, and family members can spend them on rewards.
+
 ## 0.17.0
 
 - FamilyOS 0.17.0: share one calendar event as a picture, a message or a calendar file.
