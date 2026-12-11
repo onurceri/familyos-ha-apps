@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.0
+
+- FamilyOS 0.19.0: count down to marked events on Today and on displays.
+- A reminder sent before the event's day says the date.
+
 ## 0.18.0
 
 - FamilyOS 0.18.0: chores earn points, and family members can spend them on rewards.
