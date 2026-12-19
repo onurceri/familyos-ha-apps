@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.20.0
+
+- FamilyOS 0.20.0: for each AI app you connect, choose what it may see, suggest or do at once. Keys you already made keep working as before.
+- Set thermostats and arm or disarm alarm panels from FamilyOS, with the Home Assistant extension 0.6.0 (**Settings → Family → Extensions → Check for updates**).
+- The assistant also suggests new pets, vehicles, homes and shopping lists, and changes to their details.
+- When two people change the same event, task, chore or note, the second is told instead of overwriting the first.
+- Papers filed on records open only for admins and members at first, and points and rewards are decided by admins. Change both in **Settings → Family → Roles**.
+
 ## 0.19.0
 
 - FamilyOS 0.19.0: count down to marked events on Today and on displays.
